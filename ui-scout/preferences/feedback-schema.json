@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "storage": "append-only-jsonl",
+  "required": [
+    "timestamp",
+    "designId",
+    "action"
+  ],
+  "actions": [
+    "approved",
+    "rejected",
+    "saved-for-later",
+    "component-feedback"
+  ],
+  "fields": {
+    "timestamp": "ISO-8601",
+    "designId": "UI-*",
+    "action": "enum",
+    "component": "optional string",
+    "feedback": "optional verbatim string"
+  }
+}

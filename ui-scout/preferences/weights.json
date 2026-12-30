@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-02T15:44:28.239Z",
+  "explicit": [
+    {
+      "attribute": "clean-modern",
+      "weight": 1,
+      "confidence": "high",
+      "evidence": "Initial user request"
+    }
+  ],
+  "learned": [],
+  "componentFeedbackMultiplier": 2,
+  "explorationFraction": 0.2
+}

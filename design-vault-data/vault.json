@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "collections": [],
+  "favorites": [],
+  "componentSaves": [],
+  "feedback": [
+    {
+      "id": "17ad7696-b8f2-4d5f-a2ef-b32015a4b57c",
+      "type": "favorite",
+      "designId": "UI-20261201-001",
+      "value": false,
+      "at": "2026-12-01T14:57:32.157Z"
+    },
+    {
+      "id": "08b30a9a-4877-4877-a8e4-4df171814529",
+      "type": "favorite",
+      "designId": "UI-20261201-001",
+      "value": true,
+      "at": "2026-12-01T14:57:31.928Z"
+    },
+    {
+      "id": "64fcab30-59f2-4c5b-8570-95ca3821f945",
+      "type": "favorite",
+      "designId": "UI-20261201-001",
+      "value": false,
+      "at": "2026-12-01T14:57:31.473Z"
+    },
+    {
+      "id": "88198b3d-c6a8-41a6-9699-a4ad1eacf16d",
+      "type": "favorite",
+      "designId": "UI-20261201-001",
+      "value": true,
+      "at": "2026-12-01T14:57:29.766Z"
+    }
+  ],
+  "settings": {
+    "frequency": 60,
+    "paused": false,
+    "theme": "dark"
+  },
+  "activity": [
+    {
+      "at": "2026-12-01T14:57:32.223Z",
+      "type": "favorite",
+      "message": "Removed a favorite"
+    },
+    {
+      "at": "2026-12-01T14:57:31.991Z",
+      "type": "favorite",
+      "message": "Added a favorite"
+    },
+    {
+      "at": "2026-12-01T14:57:31.539Z",
+      "type": "favorite",
+      "message": "Removed a favorite"
+    },
+    {
+      "at": "2026-12-01T14:57:29.837Z",
+      "type": "favorite",
+      "message": "Added a favorite"
+    },
+    {
+      "at": "2026-12-01T12:26:06.452Z",
+      "type": "import",
+      "message": "Imported verified UI Scout discoveries"
+    }
+  ]
+}
